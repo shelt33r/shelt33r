@@ -36,4 +36,4 @@
 
 ### 🛠 Core Stack
 
-![](https://img.shields.io/badge/C%2B%2B
+![](https://img.shields.io/badge/C%2B%2B17-161b22?style=flat-square&logo=cplusplus&logoColor=00599C) ![](https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=7F52FF) ![](https://img.shields.io/badge/Jetpack_Compose-161b22?style=flat-square&logo=jetpackcompose&logoColor=4285F4) ![](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138) ![](https://img.shields.io/badge/SwiftUI-161b22?style=flat-square&logo=swift&logoColor=007AFF) ![](https://img.shields.io/badge/AAudio_%2F_Core_Audio-161b22?style=flat-square) ![](https://img.shields.io/badge/Shizuku_%2F_libsu-161b22?style=flat-square) ![](https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=2088FF)
