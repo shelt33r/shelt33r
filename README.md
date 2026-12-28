@@ -15,13 +15,12 @@
 | [**PulseDSP**](https://github.com/shelt33r/PulseDSP) | `iOS` `Android` | Cross-platform local audio player powered by a lock-free C++17 DSP engine *(Varispeed, ReplayGain 2.0, 10-band Biquad EQ, Compressor, Peak Limiter, 120 FPS Enhanced LRC)* |
 | [**PulseFX**](https://github.com/shelt33r/PulseFX) | `Android` | System-wide parametric equalizer & real-time audio processor built on `CoreDSP` with AutoEq profiles and Root/Shizuku support |
 
-### ⚙️ System, Hardware & Battery — `Flux*` & `ZeroWake`
+### ⚙️ System, Hardware & Battery — `Flux*`
 
 | Project | Platform | Description |
 | :--- | :---: | :--- |
 | [**FluxDisplay**](https://github.com/shelt33r/FluxDisplay) | `Android` | Precise resolution, DPI, per-app refresh rate controller, and 60 Hz Battery Saver bypass via Root, Shizuku, or built-in ADB TCP/IP *(no `AccessibilityService`)* |
 | [**FluxCharge**](https://github.com/shelt33r/FluxCharge) | `Android` | Hardware charge limiter, current control, smart alarm sync, and Bypass Charging controller with kernel safety watchdog |
-| [**ZeroWake**](https://github.com/shelt33r/ZeroWake) | `Android` | Event-driven background app hibernator and wakelock analyzer without `AccessibilityService` |
 | [**CoreStats**](https://github.com/shelt33r/CoreStats) | `iOS` | Native SwiftUI & C++17 hardware monitor displaying real `AppleSmartBattery` health, cycle count, wattage, CPU/RAM telemetry, and Live Activities |
 
 ### 🌐 Network & Media
