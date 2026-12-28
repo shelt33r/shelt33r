@@ -21,7 +21,6 @@
 | :--- | :---: | :--- |
 | [**FluxDisplay**](https://github.com/shelt33r/FluxDisplay) | `Android` | Precise resolution, DPI, per-app refresh rate controller, and 60 Hz Battery Saver bypass via Root, Shizuku, or built-in ADB TCP/IP *(no `AccessibilityService`)* |
 | [**FluxCharge**](https://github.com/shelt33r/FluxCharge) | `Android` | Hardware charge limiter, current control, smart alarm sync, and Bypass Charging controller with kernel safety watchdog |
-| [**CoreStats**](https://github.com/shelt33r/CoreStats) | `iOS` | Native SwiftUI & C++17 hardware monitor displaying real `AppleSmartBattery` health, cycle count, wattage, CPU/RAM telemetry, and Live Activities |
 
 ### 🌐 Network & Media
 
