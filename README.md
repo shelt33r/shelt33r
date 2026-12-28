@@ -30,7 +30,6 @@
 | :--- | :---: | :--- |
 | [**VeilDNS**](https://github.com/shelt33r/VeilDNS) | `Android` `iOS` | Local C++17 Split-DNS router (DoH/DoT) with AdBlock, IPv6/QUIC anti-leak (`AAAA/SVCB`), and TLS `ClientHello` fragmentation |
 | [**AeroTube**](https://github.com/shelt33r/AeroTube) | `Android` | Battery-optimized fork of Litube with hardware-only codec selection, adaptive buffering, and fullscreen related videos carousel |
-| [**VeloTube**](https://github.com/shelt33r/VeloTube) | `iOS` | Lightweight native SwiftUI YouTube client with PiP, background playback, SponsorBlock, and offline caching |
 
 ---
 
