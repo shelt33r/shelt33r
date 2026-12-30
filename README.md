@@ -12,22 +12,22 @@
 
 | Project | Platform | Description |
 | :--- | :---: | :--- |
-| [**PulseDSP**](https://github.com/shelt33r/PulseDSP) | `iOS` `Android` | Cross-platform local audio player powered by a lock-free C++17 DSP engine *(Varispeed, ReplayGain 2.0, 10-band Biquad EQ, Compressor, Peak Limiter, 120 FPS Enhanced LRC)* |
-| [**PulseFX**](https://github.com/shelt33r/PulseFX) | `Android` | System-wide parametric equalizer & real-time audio processor built on `CoreDSP` with AutoEq profiles and Root/Shizuku support |
+| [**PulseDSP**](https://github.com/shelt33r/PulseDSP) | `iOS` `Android` | Cross-platform offline-first audio player powered by a lock-free C++17 `CoreDSP` engine *(Varispeed, ReplayGain 2.0, Compressor + AUv3 RoughRider3 on iOS, 10-band Biquad EQ, Bass Mono, Crossfeed, Stereo Width, Peak Limiter, Playlists/M3U, 120 FPS Enhanced LRC)* |
+| [**PulseFX**](https://github.com/shelt33r/PulseFX) | `Android` | System-wide audio DSP processor powered by native C++17 `CoreDSP`, Magisk/KernelSU AudioFlinger module *(AML)*, and `DynamicsProcessing` API *(EQ, Compressor, Pitch Shifter, Peak Limiter, AutoEq device profiles)* |
 
 ### ⚙️ System, Hardware & Battery — `Flux*`
 
 | Project | Platform | Description |
 | :--- | :---: | :--- |
-| [**FluxDisplay**](https://github.com/shelt33r/FluxDisplay) | `Android` | Precise resolution, DPI, per-app refresh rate controller, and 60 Hz Battery Saver bypass via Root, Shizuku, or built-in ADB TCP/IP *(no `AccessibilityService`)* |
-| [**FluxCharge**](https://github.com/shelt33r/FluxCharge) | `Android` | Hardware charge limiter, current control, smart alarm sync, and Bypass Charging controller with kernel safety watchdog |
+| [**FluxDisplay**](https://github.com/shelt33r/FluxDisplay) | `Android` | Precise resolution, DPI, per-app refresh rate & resolution controller, battery/thermal rules, and 60 Hz Battery Saver bypass via Root, Shizuku, or built-in ADB TCP/IP *(no `AccessibilityService`)* |
+| [**FluxCharge**](https://github.com/shelt33r/FluxCharge) | `Android` | Smart battery charge, current & voltage limiter with Game/Thermal Bypass Charging, Smart Alarm, telemetry & analytics, reliable boot autostart, and safety watchdog *(Root / Shizuku / ADB)* |
 
 ### 🌐 Network & Media
 
 | Project | Platform | Description |
 | :--- | :---: | :--- |
-| [**VeilDNS**](https://github.com/shelt33r/VeilDNS) | `Android` `iOS` `Windows` | Local C++17 Split-DNS router (DoH/DoT) with AdBlock, IPv6/QUIC anti-leak (`AAAA/SVCB`), and TLS `ClientHello` fragmentation |
-| [**AeroTube**](https://github.com/shelt33r/AeroTube) | `Android` | Battery-optimized fork of Litube with hardware-only codec selection, adaptive buffering, and fullscreen related videos carousel |
+| [**VeilDNS**](https://github.com/shelt33r/VeilDNS) | `Android` `iOS` `Windows` | Cross-platform local C++17 `DnsCore` router (DoH/DoT) with AdBlock, AI Split-DNS, IPv6/QUIC anti-leak (`AAAA`/`SVCB`/`HTTPS`), TLS `ClientHello` fragmentation, and optional Cloudflare WARP *(WireGuard / Wintun)* |
+| [**AeroTube**](https://github.com/shelt33r/AeroTube) | `Android` | Battery-optimized fork of Litube *(Media3)* with background video disable, hardware codec priority *(no software AV1)*, adaptive buffering, sleep timer, 128 MB audio cache, and fullscreen related videos carousel |
 
 ---
 
