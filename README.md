@@ -2,7 +2,7 @@
 
 # Hi, I'm shelt33r 👋
 
-<p>System & mobile developer building <b>zero-overhead, native, open-source utilities</b> for <b>Android</b> and <b>iOS</b> with <b>C++17</b>, <b>Kotlin (Jetpack Compose)</b>, and <b>Swift (SwiftUI)</b>.</p>
+<p>System & mobile developer building <b>zero-overhead, native, open-source utilities</b> for <b>Android</b>, <b>iOS</b>, and <b>Windows</b> with <b>C++17</b>, <b>Kotlin (Jetpack Compose)</b>, and <b>Swift (SwiftUI)</b>.</p>
 
 </div>
 
@@ -26,7 +26,7 @@
 
 | Project | Platform | Description |
 | :--- | :---: | :--- |
-| [**VeilDNS**](https://github.com/shelt33r/VeilDNS) | `Android` `iOS` | Local C++17 Split-DNS router (DoH/DoT) with AdBlock, IPv6/QUIC anti-leak (`AAAA/SVCB`), and TLS `ClientHello` fragmentation |
+| [**VeilDNS**](https://github.com/shelt33r/VeilDNS) | `Android` `iOS` `Windows` | Local C++17 Split-DNS router (DoH/DoT) with AdBlock, IPv6/QUIC anti-leak (`AAAA/SVCB`), and TLS `ClientHello` fragmentation |
 | [**AeroTube**](https://github.com/shelt33r/AeroTube) | `Android` | Battery-optimized fork of Litube with hardware-only codec selection, adaptive buffering, and fullscreen related videos carousel |
 
 ---
